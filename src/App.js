@@ -48,7 +48,7 @@ function App() {
 	return ( 
 		<ThemeProvider theme={isDarkMode? darkTheme : lightTheme}>
 			<Root className="App">
-				<Header title="collegefishies' coding blog"/>  
+				<Header title="Enrique Mendez · coding blog"/>  
 				<Routes>
 					<Route path="/" element={<Blog />} />
 					<Route path="/samples" element={<Samples />} />

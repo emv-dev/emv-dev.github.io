@@ -2,6 +2,8 @@
 
 Source for my personal site and coding blog, live at **https://emv-dev.github.io**.
 
+![The blog's home page in dark mode: a grid of post cards with illustrations](docs/screenshot.jpg)
+
 It's a React single-page app (Create React App, React Router, styled-components and
 React Bootstrap) with a blog of posts from my front-end coursework, interactive design
 samples such as a Sudoku board and a random-user fetcher, and a page of useful links. It
